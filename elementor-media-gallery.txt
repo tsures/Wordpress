@@ -1,4 +1,4 @@
-add captions and URL to elementor media gallery
+add captions and URL to elementor image carousel
 <html>
     <script>
 document.addEventListener("DOMContentLoaded", function () {
